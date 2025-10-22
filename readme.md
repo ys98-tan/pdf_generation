@@ -71,9 +71,9 @@ const copies = 5; // Number of times to repeat each PDF
 ```
 
 Example output file:
-
+```
 output_pdfs/document_multi.pdf
-
+```
 ### ❌ Remove Certain Pages
 
 This script removes specific pages from each PDF file.
@@ -89,15 +89,16 @@ const pagesToRemove = [1, 3]; // Removes 1st and 3rd pages
 ```
 
 Example output file:
-
+```
 output_pdfs/document_clean.pdf
+```
+
+---
 
 ## 🪶 Dependencies
 
-Node.js
- ≥ v14
-
-pdf-lib
+* Node.js - ≥ v14
+* pdf-lib
 
 Install with:
 ```
