@@ -3,8 +3,8 @@ const path = require('path');
 const { PDFDocument } = require('pdf-lib');
 
 // -------- CONFIG --------
-const inputFolder = './old_pdf';
-const outputFolder = './new_pdf';
+const inputFolder = './input_pdf';
+const outputFolder = './output_pdf';
 const pagesToRemove = [2, 4]; // Pages to remove (1-based index, e.g. 1 = first page)
 
 // -------- MAIN --------
